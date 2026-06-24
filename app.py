@@ -98,7 +98,7 @@ st.markdown(
   .avatar{ width:240px; height:240px; border-radius:50%; padding:6px;
     background:conic-gradient(from 140deg,var(--accent),var(--accent2),var(--accent3),var(--accent));
     box-shadow:0 18px 40px -18px rgba(0,0,0,.6); margin:0 auto; }
-  .avatar img{ width:100%; height:100%; object-fit:cover; border-radius:50%; border:4px solid var(--bg); display:block; }
+  .avatar img{ width:100%; height:100%; object-fit:cover; object-position:top center; border-radius:50%; border:4px solid var(--bg); display:block; }
 
   .pill-links{ display:flex; gap:10px; flex-wrap:wrap; margin-top:22px; }
   .pill{ display:inline-flex; align-items:center; gap:7px; padding:9px 17px; border-radius:999px;
